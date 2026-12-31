@@ -1,0 +1,8 @@
+streamlit
+Pillow
+numpy
+keras
+tensorflow
+opencv-python-headless
+scikit-learn
+kagglehub
